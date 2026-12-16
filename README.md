@@ -22,3 +22,9 @@ The completeness script is a research workflow, not a standalone CLI. It expects
 ## Status
 
 Research code; no operational earthquake prediction or monitoring guarantee. Dependency compatibility and numerical results should be validated before reuse. No scientific source code is changed by this documentation.
+
+## Related earthquake research
+
+- [fractional-delayed-fault-model](https://github.com/yamenetoo/fractional-delayed-fault-model) — Stochastic interacting-fault modeling and validation.
+
+If this research is useful to you, consider starring the repository to bookmark it. Feedback and reproducible issue reports are welcome.

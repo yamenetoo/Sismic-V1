@@ -1,0 +1,4 @@
+partition,primary_model,history_regions,history_events,upper_records,genuine_complete_intervals,terminal_censored_intervals,min_records_per_region,max_records_per_region,backtest_regions,initial_train_events,heldout_events_assigned,unassigned_history_events,unassigned_training_events,backtest_genuine_targets,backtest_censored_targets
+quadtree,record_transitions,7,1214,41,34,7,3,10,1,410,804,0,0,2,1
+skater,record_transitions,18,1214,79,61,18,2,7,5,410,804,0,0,4,5
+maxp,record_transitions,23,1214,87,64,23,2,7,8,410,804,0,0,8,8

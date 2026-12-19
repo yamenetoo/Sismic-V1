@@ -1,0 +1,59 @@
+{
+  "source": "USGS FDSN Event API / ComCat",
+  "event_type": "earthquake",
+  "magnitude_floor": null,
+  "query_start_utc": "1800-01-01T00:00:00.000Z",
+  "query_end_utc": "2026-12-18T00:47:32.784Z",
+  "retrieved_utc": "2026-12-18T00:47:53.864Z",
+  "boundary_source": "OpenStreetMap contributors via Nominatim, ODbL 1.0",
+  "boundary_url": "https://www.openstreetmap.org/relation/304938",
+  "boundary_crs": "EPSG:4326",
+  "boundary_geometry_type": "MultiPolygon",
+  "bbox_wsen": [
+    44.0318908,
+    24.8353084,
+    63.3332704,
+    39.7824624
+  ],
+  "boundary_rule": "covers(point): includes points exactly on boundary; current administrative polygon, may include territorial waters",
+  "queries": [
+    {
+      "starttime": "1800-01-01T00:00:00.000Z",
+      "endtime": "2026-12-18T00:47:32.784Z",
+      "count": 9350,
+      "received": 9350,
+      "query_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?minlatitude=24.8353084&maxlatitude=39.7824624&minlongitude=44.0318908&maxlongitude=63.3332704&eventtype=earthquake&starttime=1800-01-01T00%3A00%3A00.000Z&endtime=2026-12-18T00%3A47%3A32.784Z&format=geojson&orderby=time-asc&limit=20000",
+      "count_url": "https://earthquake.usgs.gov/fdsnws/event/1/count?minlatitude=24.8353084&maxlatitude=39.7824624&minlongitude=44.0318908&maxlongitude=63.3332704&eventtype=earthquake&starttime=1800-01-01T00%3A00%3A00.000Z&endtime=2026-12-18T00%3A47%3A32.784Z",
+      "api_version": "2.9.0"
+    }
+  ],
+  "bbox_unique_events": 9350,
+  "bbox_received_records": 9350,
+  "duplicates_removed": 0,
+  "invalid_coordinate_events": 0,
+  "outside_polygon": 956,
+  "iran_events": 8394,
+  "first_event_utc": "1904-11-09T03:27:19.380000+00:00",
+  "last_event_utc": "2026-12-11T00:49:06.294000+00:00",
+  "missing_magnitude": 333,
+  "missing_depth": 0,
+  "pre_1910": 5,
+  "analysis_ready_events": 8061,
+  "min_magnitude": 0.0,
+  "max_magnitude": 7.7,
+  "magnitude_types": {
+    "mb": 6591,
+    "mw": 479,
+    "None": 393,
+    "ml": 273,
+    "mblg": 258,
+    "mwc": 162,
+    "mww": 129,
+    "ms": 61,
+    "mwb": 34,
+    "mwr": 6,
+    "md": 4,
+    "m": 2,
+    "mb_lg": 2
+  }
+}

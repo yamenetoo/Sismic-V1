@@ -1,0 +1,35 @@
+{
+  "source": "github",
+  "github_repo": "yamenetoo/Sismic-V1",
+  "github_ref": "2ec53499b2a93d3909bc9b6ad81c6ba69cdbed7c",
+  "github_path": "data/iran",
+  "start": "2000-01-01 00:00:00+00:00",
+  "cutoff": "2010-01-01 00:00:00+00:00",
+  "end": "2026-12-18 00:47:32.784000+00:00",
+  "threshold": 4.5,
+  "shape": 0.0,
+  "minimum": 50,
+  "grid_km": 10,
+  "grid_cells": 17511,
+  "eligible_events": 1214,
+  "initial_training_events": 410,
+  "missing_or_invalid_catalogue_rows": 333,
+  "methods": [
+    "quadtree",
+    "skater",
+    "maxp"
+  ],
+  "models": [
+    "record_transitions",
+    "full",
+    "pooled_wait"
+  ],
+  "primary_model": "record_transitions",
+  "horizons_years": [
+    1,
+    5,
+    10
+  ],
+  "prediction_interval_level": 0.9,
+  "note": "Genuine strict record transitions only, never threshold-to-first. Historical full-window partitions used only for prospective descriptive forecasts. Fixed training-only partition for rolling evaluation. Same-timestamp records collapsed in evaluation; conditional model intervals exclude parameter uncertainty. Region partitions have different targets; compare models within a partition, not raw scores across partitions. Research only."
+}

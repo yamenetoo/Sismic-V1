@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+data_from_github/
+data_from_drive/
+data/live/
+upper_record_results/
+regional_results/
+results_live/
+client_secret*.json
+token*.json
+drive_file_ids.json
+!drive_file_ids.example.json
